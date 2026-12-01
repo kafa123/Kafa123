@@ -152,19 +152,17 @@ An Android application currently under development, designed to combine habit tr
 
 ---
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kafa123&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=36C98F&icon_color=36C98F&text_color=FFFFFF"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=kafa123&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=36C98F&icon_color=36C98F&text_color=FFFFFF" />
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=kafa123&theme=dark&hide_border=true&background=0D1117&stroke=36C98F&ring=36C98F&fire=F59E0B&currStreakLabel=36C98F"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kafa123&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=36C98F&text_color=FFFFFF"/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=kafa123&theme=github-compact&hide_border=true&bg_color=0D1117&color=36C98F&line=36C98F&point=FFFFFF"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kafa123&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=36C98F&text_color=FFFFFF" />
 
 </div>
+
 
 ---
 
