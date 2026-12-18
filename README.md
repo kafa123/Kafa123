@@ -23,6 +23,7 @@ class SoftwareEngineer:
 
         self.primary_stack = [
             "C#",
+            "Laravel",
             "ASP.NET Core",
             "SQL Server",
             "Kotlin"
