@@ -163,6 +163,11 @@ An Android application currently under development, designed to combine habit tr
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kafa123&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=36C98F&text_color=FFFFFF" />
 
 </div>
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=kafa123&theme=dark&hide_border=true&background=0D1117&stroke=0D1117&ring=36C98F&fire=36C98F&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=36C98F&sideLabels=36C98F&dates=9AA89F)](https://git.io/streak-stats)
+
+</div>
 
 
 ---
