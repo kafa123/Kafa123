@@ -18,7 +18,7 @@ class SoftwareEngineer:
         self.name = "Nur Muhammad Kafabih"
         self.username = "Kafabih"
         self.role = "Software Engineer"
-        self.education = "Software Engineering"
+        self.education = "Software Engineering Gadjah Mada University"
         self.location = "Yogyakarta, Indonesia"
 
         self.primary_stack = [
